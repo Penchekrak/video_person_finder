@@ -1,0 +1,974 @@
+{
+  "/Volumes/T7 Shield/lk2026/DSC_3720.MOV": {
+    "hash": "68684a927eaf414e",
+    "cache_path": ".cache/video_DSC_3720_68684a927eaf414e.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3721.MOV": {
+    "hash": "dab1d915e3e377e3",
+    "cache_path": ".cache/video_DSC_3721_dab1d915e3e377e3.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3722.MOV": {
+    "hash": "7cba2b656e55a814",
+    "cache_path": ".cache/video_DSC_3722_7cba2b656e55a814.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3723.MOV": {
+    "hash": "d295285f9dfef73b",
+    "cache_path": ".cache/video_DSC_3723_d295285f9dfef73b.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3724.MOV": {
+    "hash": "912df396c4801649",
+    "cache_path": ".cache/video_DSC_3724_912df396c4801649.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3725.MOV": {
+    "hash": "a3707b1f0caeae25",
+    "cache_path": ".cache/video_DSC_3725_a3707b1f0caeae25.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3726.MOV": {
+    "hash": "f82ab3a652449590",
+    "cache_path": ".cache/video_DSC_3726_f82ab3a652449590.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3727.MOV": {
+    "hash": "1b72b35d63931e46",
+    "cache_path": ".cache/video_DSC_3727_1b72b35d63931e46.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3728.MOV": {
+    "hash": "10568f036c8f5fd0",
+    "cache_path": ".cache/video_DSC_3728_10568f036c8f5fd0.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3729.MOV": {
+    "hash": "ce21201dac251400",
+    "cache_path": ".cache/video_DSC_3729_ce21201dac251400.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3730.MOV": {
+    "hash": "0d4e3e57ccd458a4",
+    "cache_path": ".cache/video_DSC_3730_0d4e3e57ccd458a4.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3731.MOV": {
+    "hash": "9d5ab9c1a7826b88",
+    "cache_path": ".cache/video_DSC_3731_9d5ab9c1a7826b88.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3732.MOV": {
+    "hash": "e52373cdf2bbc9e3",
+    "cache_path": ".cache/video_DSC_3732_e52373cdf2bbc9e3.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3733.MOV": {
+    "hash": "9254fadfa34f4845",
+    "cache_path": ".cache/video_DSC_3733_9254fadfa34f4845.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3734.MOV": {
+    "hash": "66db9e4ad4cf758b",
+    "cache_path": ".cache/video_DSC_3734_66db9e4ad4cf758b.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3735.MOV": {
+    "hash": "40aa130b4b407169",
+    "cache_path": ".cache/video_DSC_3735_40aa130b4b407169.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3736.MOV": {
+    "hash": "b6233e864a93e22e",
+    "cache_path": ".cache/video_DSC_3736_b6233e864a93e22e.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3737.MOV": {
+    "hash": "a931c073ee6ddce2",
+    "cache_path": ".cache/video_DSC_3737_a931c073ee6ddce2.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3738.MOV": {
+    "hash": "1f8f864a73b93bee",
+    "cache_path": ".cache/video_DSC_3738_1f8f864a73b93bee.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3739.MOV": {
+    "hash": "8d4d894d96a86155",
+    "cache_path": ".cache/video_DSC_3739_8d4d894d96a86155.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3740.MOV": {
+    "hash": "c5d9d4256ac02d04",
+    "cache_path": ".cache/video_DSC_3740_c5d9d4256ac02d04.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3741.MOV": {
+    "hash": "32627f27bd8889b9",
+    "cache_path": ".cache/video_DSC_3741_32627f27bd8889b9.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3742.MOV": {
+    "hash": "7fc92a944c79c5bc",
+    "cache_path": ".cache/video_DSC_3742_7fc92a944c79c5bc.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3743.MOV": {
+    "hash": "8e1ea30ac8de3b5f",
+    "cache_path": ".cache/video_DSC_3743_8e1ea30ac8de3b5f.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3744.MOV": {
+    "hash": "41cb312fcd66a57e",
+    "cache_path": ".cache/video_DSC_3744_41cb312fcd66a57e.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3745.MOV": {
+    "hash": "b50f77ff6dacf836",
+    "cache_path": ".cache/video_DSC_3745_b50f77ff6dacf836.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3746.MOV": {
+    "hash": "c4bef0f413360758",
+    "cache_path": ".cache/video_DSC_3746_c4bef0f413360758.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3747.MOV": {
+    "hash": "4bc56f4e1e1584ba",
+    "cache_path": ".cache/video_DSC_3747_4bc56f4e1e1584ba.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3748.MOV": {
+    "hash": "00368cda473c947b",
+    "cache_path": ".cache/video_DSC_3748_00368cda473c947b.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3749.MOV": {
+    "hash": "092cad4826d34bab",
+    "cache_path": ".cache/video_DSC_3749_092cad4826d34bab.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3750.MOV": {
+    "hash": "8d3b4ee5a6c00a1c",
+    "cache_path": ".cache/video_DSC_3750_8d3b4ee5a6c00a1c.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3751.MOV": {
+    "hash": "e93fb1d350621999",
+    "cache_path": ".cache/video_DSC_3751_e93fb1d350621999.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3752.MOV": {
+    "hash": "04cf0833eb2d6d02",
+    "cache_path": ".cache/video_DSC_3752_04cf0833eb2d6d02.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3753.MOV": {
+    "hash": "c30159e6bc5a1c4e",
+    "cache_path": ".cache/video_DSC_3753_c30159e6bc5a1c4e.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3754.MOV": {
+    "hash": "1ee28cc6b3673ac1",
+    "cache_path": ".cache/video_DSC_3754_1ee28cc6b3673ac1.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3755.MOV": {
+    "hash": "523647f9544f7ee1",
+    "cache_path": ".cache/video_DSC_3755_523647f9544f7ee1.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3756.MOV": {
+    "hash": "5787970a0cdebbbc",
+    "cache_path": ".cache/video_DSC_3756_5787970a0cdebbbc.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3757.MOV": {
+    "hash": "3e04208e0c471574",
+    "cache_path": ".cache/video_DSC_3757_3e04208e0c471574.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3823.MOV": {
+    "hash": "8dbcb4cbf6a27596",
+    "cache_path": ".cache/video_DSC_3823_8dbcb4cbf6a27596.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3824.MOV": {
+    "hash": "d0e42925e7611255",
+    "cache_path": ".cache/video_DSC_3824_d0e42925e7611255.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3825.MOV": {
+    "hash": "218d1aea4b9728a8",
+    "cache_path": ".cache/video_DSC_3825_218d1aea4b9728a8.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3826.MOV": {
+    "hash": "4190b643d9f277f2",
+    "cache_path": ".cache/video_DSC_3826_4190b643d9f277f2.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3827.MOV": {
+    "hash": "21e1fd26ea2e0930",
+    "cache_path": ".cache/video_DSC_3827_21e1fd26ea2e0930.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3828.MOV": {
+    "hash": "6d9991d6439ea0f3",
+    "cache_path": ".cache/video_DSC_3828_6d9991d6439ea0f3.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3829.MOV": {
+    "hash": "93b7de77b2b0d094",
+    "cache_path": ".cache/video_DSC_3829_93b7de77b2b0d094.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3830.MOV": {
+    "hash": "3221cf7ef369804a",
+    "cache_path": ".cache/video_DSC_3830_3221cf7ef369804a.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3831.MOV": {
+    "hash": "4d0c335d07241e51",
+    "cache_path": ".cache/video_DSC_3831_4d0c335d07241e51.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3832.MOV": {
+    "hash": "2e6f17aeebaee493",
+    "cache_path": ".cache/video_DSC_3832_2e6f17aeebaee493.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3833.MOV": {
+    "hash": "8ad44eda88b8cec5",
+    "cache_path": ".cache/video_DSC_3833_8ad44eda88b8cec5.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3834.MOV": {
+    "hash": "416f6139ad1b0134",
+    "cache_path": ".cache/video_DSC_3834_416f6139ad1b0134.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3835.MOV": {
+    "hash": "27d47ff59e4eeefa",
+    "cache_path": ".cache/video_DSC_3835_27d47ff59e4eeefa.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3836.MOV": {
+    "hash": "2c24da40f9fbb806",
+    "cache_path": ".cache/video_DSC_3836_2c24da40f9fbb806.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3837.MOV": {
+    "hash": "a3b774f6f137e609",
+    "cache_path": ".cache/video_DSC_3837_a3b774f6f137e609.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3838.MOV": {
+    "hash": "d1714006d20e86b8",
+    "cache_path": ".cache/video_DSC_3838_d1714006d20e86b8.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3839.MOV": {
+    "hash": "04bc82f0700718dd",
+    "cache_path": ".cache/video_DSC_3839_04bc82f0700718dd.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3840.MOV": {
+    "hash": "56bcc3bcba5f21fd",
+    "cache_path": ".cache/video_DSC_3840_56bcc3bcba5f21fd.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3841.MOV": {
+    "hash": "1df9b6b7b78c2ae0",
+    "cache_path": ".cache/video_DSC_3841_1df9b6b7b78c2ae0.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3842.MOV": {
+    "hash": "4eb85cbac42e8f11",
+    "cache_path": ".cache/video_DSC_3842_4eb85cbac42e8f11.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3843.MOV": {
+    "hash": "f87c2e9c182fd101",
+    "cache_path": ".cache/video_DSC_3843_f87c2e9c182fd101.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3844.MOV": {
+    "hash": "55c283d077545fa7",
+    "cache_path": ".cache/video_DSC_3844_55c283d077545fa7.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3845.MOV": {
+    "hash": "00897b4f55142dd2",
+    "cache_path": ".cache/video_DSC_3845_00897b4f55142dd2.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3846.MOV": {
+    "hash": "4a52b4672b5312e0",
+    "cache_path": ".cache/video_DSC_3846_4a52b4672b5312e0.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3847.MOV": {
+    "hash": "f8aeaa5c14888368",
+    "cache_path": ".cache/video_DSC_3847_f8aeaa5c14888368.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3848.MOV": {
+    "hash": "f17a6379b49cd782",
+    "cache_path": ".cache/video_DSC_3848_f17a6379b49cd782.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3849.MOV": {
+    "hash": "dafc589ec9af9f06",
+    "cache_path": ".cache/video_DSC_3849_dafc589ec9af9f06.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3850.MOV": {
+    "hash": "0520a85bddf575c5",
+    "cache_path": ".cache/video_DSC_3850_0520a85bddf575c5.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3851.MOV": {
+    "hash": "354f49c518e9b43b",
+    "cache_path": ".cache/video_DSC_3851_354f49c518e9b43b.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3852.MOV": {
+    "hash": "b46abaa64f55510f",
+    "cache_path": ".cache/video_DSC_3852_b46abaa64f55510f.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3853.MOV": {
+    "hash": "1f26bc53403b5627",
+    "cache_path": ".cache/video_DSC_3853_1f26bc53403b5627.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3854.MOV": {
+    "hash": "9791269ee44f5016",
+    "cache_path": ".cache/video_DSC_3854_9791269ee44f5016.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3855.MOV": {
+    "hash": "f48ea09cc65f5e7e",
+    "cache_path": ".cache/video_DSC_3855_f48ea09cc65f5e7e.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3856.MOV": {
+    "hash": "eb63d176a341d2a3",
+    "cache_path": ".cache/video_DSC_3856_eb63d176a341d2a3.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3857.MOV": {
+    "hash": "e911d3eb223c510c",
+    "cache_path": ".cache/video_DSC_3857_e911d3eb223c510c.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3858.MOV": {
+    "hash": "0c742af9eb46a8b4",
+    "cache_path": ".cache/video_DSC_3858_0c742af9eb46a8b4.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3859.MOV": {
+    "hash": "7fe0563cb128267c",
+    "cache_path": ".cache/video_DSC_3859_7fe0563cb128267c.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3860.MOV": {
+    "hash": "1c383078c8b241e7",
+    "cache_path": ".cache/video_DSC_3860_1c383078c8b241e7.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3861.MOV": {
+    "hash": "03e3fd46732160b4",
+    "cache_path": ".cache/video_DSC_3861_03e3fd46732160b4.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3862.MOV": {
+    "hash": "d1f668cdfd0ed4ba",
+    "cache_path": ".cache/video_DSC_3862_d1f668cdfd0ed4ba.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3863.MOV": {
+    "hash": "931893daf66afdc8",
+    "cache_path": ".cache/video_DSC_3863_931893daf66afdc8.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3864.MOV": {
+    "hash": "6b55c2ce3d07efec",
+    "cache_path": ".cache/video_DSC_3864_6b55c2ce3d07efec.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  },
+  "/Volumes/T7 Shield/lk2026/DSC_3865.MOV": {
+    "hash": "f76a47664694ae5a",
+    "cache_path": ".cache/video_DSC_3865_f76a47664694ae5a.pkl",
+    "params": {
+      "threshold": 0.55,
+      "frame_skip": 1,
+      "det_size": 640,
+      "min_segment_frames": 3,
+      "min_face_size": 60,
+      "min_quality": 0.3
+    }
+  }
+}
